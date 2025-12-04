@@ -22,20 +22,20 @@ const products: Product[] = [
   { id: 1, name: "WiFi Pineapple", price: "₹16,999", description: "Advanced wireless auditing tool for network analysis.", icon: <Wifi className="w-12 h-12" />, category: "Hardware" },
   { id: 2, name: "Rubber Ducky", price: "₹4,999", description: "Keystroke injection tool for rapid payload deployment.", icon: <Terminal className="w-12 h-12" />, category: "Hardware" },
   { id: 3, name: "Proxmark3", price: "₹29,999", description: "The industry standard for RFID/NFC analysis.", icon: <Cpu className="w-12 h-12" />, category: "Hardware" },
-  { id: 4, name: "HackRF One", price: "₹27,500", description: "Software Defined Radio peripheral capable of transmission.", icon: <Radio className="w-12 h-12" />, category: "Hardware" },
-  { id: 5, name: "Flipper Zero", price: "₹14,500", description: "Portable multi-tool for geeks.", icon: <Cpu className="w-12 h-12" />, category: "Hardware" },
+  { id: 4, name: "HackRF One", price: "₹27,499", description: "Software Defined Radio peripheral capable of transmission.", icon: <Radio className="w-12 h-12" />, category: "Hardware" },
+  { id: 5, name: "Flipper Zero", price: "₹44,999", description: "Portable multi-tool for geeks.", icon: <Cpu className="w-12 h-12" />, category: "Hardware" },
   { id: 6, name: "LAN Turtle", price: "₹5,499", description: "Covert System Administration and Penetration Testing tool.", icon: <Server className="w-12 h-12" />, category: "Hardware" },
 
   // Software
   { id: 7, name: "Burp Suite Pro", price: "₹34,999", description: "The world's most widely used web application security testing software.", icon: <Globe className="w-12 h-12" />, category: "Software" },
-  { id: 8, name: "Metasploit Pro", price: "₹1,25,000", description: "The world's most used penetration testing framework.", icon: <Database className="w-12 h-12" />, category: "Software" },
-  { id: 9, name: "Cobalt Strike", price: "₹2,90,000", description: "Software for Adversary Simulations and Red Team Operations.", icon: <Terminal className="w-12 h-12" />, category: "Software" },
-  { id: 10, name: "Nessus", price: "₹2,49,000", description: "The #1 vulnerability assessment solution.", icon: <Shield className="w-12 h-12" />, category: "Software" },
+  { id: 8, name: "Metasploit Pro", price: "₹1,24,999", description: "The world's most used penetration testing framework.", icon: <Database className="w-12 h-12" />, category: "Software" },
+  { id: 9, name: "Cobalt Strike", price: "₹2,89,999", description: "Software for Adversary Simulations and Red Team Operations.", icon: <Terminal className="w-12 h-12" />, category: "Software" },
+  { id: 10, name: "Nessus", price: "₹2,49,999", description: "The #1 vulnerability assessment solution.", icon: <Shield className="w-12 h-12" />, category: "Software" },
 
   // Training
   { id: 11, name: "Ethical Hacking 101", price: "₹2,499", description: "Comprehensive guide to network security fundamentals.", icon: <Shield className="w-12 h-12" />, category: "Training" },
   { id: 12, name: "Advanced Pen-Testing", price: "₹12,999", description: "Master the art of penetration testing.", icon: <Lock className="w-12 h-12" />, category: "Training" },
-  { id: 13, name: "OSCP Bootcamp", price: "₹85,000", description: "Intensive preparation for the OSCP certification.", icon: <Terminal className="w-12 h-12" />, category: "Training" },
+  { id: 13, name: "OSCP Bootcamp", price: "₹84,999", description: "Intensive preparation for the OSCP certification.", icon: <Terminal className="w-12 h-12" />, category: "Training" },
   { id: 14, name: "Social Engineering", price: "₹6,999", description: "Learn the psychological aspects of hacking.", icon: <User className="w-12 h-12" />, category: "Training" },
 ];
 
