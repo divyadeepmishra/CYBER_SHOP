@@ -4,8 +4,8 @@ import { AnimatePresence, motion } from "framer-motion";
 import { User } from "lucide-react";
 import { useState } from "react";
 import AuthOverlay from "../components/AuthOverlay";
+import Cube3D from "../components/Cube3D";
 import FluidBackground from "../components/FluidBackground";
-import SplineBackground from "../components/SplineBackground";
 import StoreInterface from "../components/StoreInterface";
 
 export default function Home() {
@@ -27,7 +27,7 @@ export default function Home() {
         transition={{ duration: 10, ease: "easeOut" }}
         className="absolute inset-0 z-0"
       >
-        <SplineBackground />
+        <Cube3D />
         <FluidBackground />
       </motion.div>
 
